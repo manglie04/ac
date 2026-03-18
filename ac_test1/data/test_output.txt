@@ -1,0 +1,30 @@
+========================================================
+       Ambiguity Clustering (AC) Decoder Results
+========================================================
+Status                        : BP converged successfully.
+Decoding Match                : NO
+BP Converged Early            : YES
+BP Iterations Used            : 9
+Num Pivots (Stage 1)          : 0
+Num Clusters (Stage 2)        : 0
+--------------------------------------------------------
+Expected Logical Effects      : 0 0 0 0 0 0 0 0 0 0 0 0 
+Decoded Logical Effects       : 1 0 1 0 1 0 1 1 0 1 0 1 
+
+========================================================
+             Performance Breakdown (CUDA)
+========================================================
+Memory Allocation (ALLOC)     :      1.227 ms
+Host to Device (H2D)          :      0.713 ms
+Device to Host (D2H)          :      0.115 ms
+--------------------------------------------------------
+Compute: BP Phase             :      2.819 ms
+Compute: AC Stage 1           :      0.000 ms
+Compute: AC Stage 2           :      0.000 ms
+Compute: AC Stage 3           :      0.000 ms
+Compute: Others/Memset        :      0.047 ms
+--------------------------------------------------------
+CPU Launch Overhead           :      4.020 ms (Info)
+--------------------------------------------------------
+TOTAL DECODING TIME           :      4.921 ms
+========================================================
